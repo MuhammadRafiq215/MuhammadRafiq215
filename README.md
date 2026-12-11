@@ -1,93 +1,101 @@
 <div align="center">
 
-# Hi, I'm Muhammad Rafique 👋
+# Muhammad Rafique
+### Python Developer · AI & Data Science Learner · Builder of Practical Software
 
-### AI & Data Science Student · Python Developer · Aspiring AI Engineer
+I turn ideas into useful applications, data workflows, and responsible AI prototypes.
 
 <p>
-  <a href="https://github.com/MuhammadRafiq215"><img src="https://img.shields.io/badge/GitHub-MuhammadRafiq215-181717?style=for-the-badge&logo=github" /></a>
-  <a href="mailto:muhammadrafiqcoder@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.instagram.com/rafiqueuniverse98/"><img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://muhammad-rafique-portfolio.streamlit.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/muhammad-rafique-ai"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:muhammadrafiqcoder@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
-
-**Turning curiosity into practical data and AI projects.**
 
 </div>
 
 ---
 
-## 🧭 About me
+## About
 
-I'm an AI and Data Science student developing practical skills in Python, data analysis, machine learning, and software development. I enjoy taking a problem from raw data and early exploration toward a documented, usable application.
+I'm Muhammad Rafique, a Python developer and AI & Data Science learner interested in building software that solves practical problems. I enjoy the full process: understanding a problem, exploring data, designing a solution, building the application, and improving it through testing and feedback.
 
-I'm building my foundation through structured learning, independent practice, and project-based work. My long-term interest is in creating useful AI-powered tools—especially technology that can make learning and access to information more inclusive.
+My work spans educational technology, data analysis, machine learning experiments, and Python-based applications. I value clear documentation, honest project claims, responsible use of data, and continuous learning.
 
-- 🎓 Studying AI & Data Science at Saylani Mass IT Training (SMIT)
-- 🧠 Exploring machine learning, data analytics, and responsible AI
-- 🐍 Building with Python and its data-science ecosystem
-- 🌱 Improving through hands-on projects, feedback, and continuous learning
-- 🌍 Interested in accessible technology and educational innovation
+- **Core language:** Python
+- **Areas I explore:** AI/ML, data science, analytics, backend development, and EdTech
+- **How I learn:** Independent study, structured training, experimentation, and project-based practice
+- **Currently focused on:** Better software engineering, model evaluation, reliable data workflows, and useful AI-powered learning tools
 
-## 🚀 Featured projects
+## Featured projects
 
-### 🎓 [EduBridge AI](https://github.com/MuhammadRafiq215/EduBridge-AI)
-An educational analytics prototype exploring how responsible, explainable AI could help educators understand learning patterns and consider student support. Current release: Streamlit UI prototype; ML integration is planned.
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/MuhammadRafiq215/EduBridge-AI">🎓 EduBridge AI</a></h3>
+      <p>An educational technology and research prototype combining learner-focused workspaces, a curated offline learning library, and transparent machine-learning experiments.</p>
+      <p><a href="https://educationbridge-ai.streamlit.app/">Live application ↗</a></p>
+      <sub>Python · Streamlit · scikit-learn · Supabase</sub>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/MuhammadRafiq215/Student-Manaagement-System">🏫 Northstar — Student Management</a></h3>
+      <p>A school-management platform with role-aware workflows and a Streamlit interface connected to a Django REST API.</p>
+      <p><a href="https://student-manaagement-system.streamlit.app/">Live application ↗</a></p>
+      <sub>Python · Streamlit · Django REST Framework · PostgreSQL</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/MuhammadRafiq215/Thor-Dataflow">⚙️ Thor Dataflow</a></h3>
+      <p>A Python data workflow project for working with CSV files and turning tabular data into useful analysis.</p>
+      <p><a href="https://muhammadrafique.pythonanywhere.com/">Live application ↗</a></p>
+      <sub>Python · Data processing · Analytics</sub>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/MuhammadRafiq215/EmployeeAttritionPredictor">📊 Employee Attrition Predictor</a></h3>
+      <p>A machine-learning classification project exploring patterns associated with employee attrition.</p>
+      <sub>Python · Pandas · scikit-learn</sub>
+    </td>
+  </tr>
+</table>
 
-### ⚙️ [Thor-Dataflow](https://github.com/MuhammadRafiq215/Thor-Dataflow)
-A data operations project focused on profiling, cleaning, and transforming tabular datasets.
+## More projects
 
-### 🪙 [Gold Dataset Analysis](https://github.com/MuhammadRafiq215/Gold-Dataset-Analysis)
-Exploratory data analysis and modelling work using gold-price data.
+- [Used-Car Dataset Analysis & Model Training](https://github.com/MuhammadRafiq215/Used-Car-Dataset-Analysis-and-Model-Training) — exploratory analysis and machine-learning practice.
+- [Gold Dataset Analysis](https://github.com/MuhammadRafiq215/Gold-Dataset-Analysis) — data exploration and modelling with gold-price data.
+- [Iris Flower Classification](https://github.com/MuhammadRafiq215/iris-flower-classification-ml) — a foundational supervised-learning project.
+- [Personal Website](https://github.com/MuhammadRafiq215/Personal-Website) — personal web presence and portfolio work.
 
-### 🚗 [Used Car Dataset Analysis](https://github.com/MuhammadRafiq215/Used-Car-Dataset-Analysis)
-Data exploration and price-prediction practice using used-car listings.
+## Tech stack
 
-### 📊 [Employee Attrition Prediction](https://github.com/MuhammadRafiq215/EmployeeAttritionPredictor)
-A machine-learning classification project exploring employee attrition patterns.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,streamlit,flask,fastapi,django,postgres,supabase" alt="Python, Git, GitHub, VS Code, Streamlit, Flask, FastAPI, Django, PostgreSQL and Supabase"/>
+</p>
 
-> Project descriptions reflect the intended scope of each repository; visit the linked repositories for implementation details and current status.
+**Data & machine learning:** Pandas · NumPy · Matplotlib · Seaborn · Plotly · scikit-learn
 
-## 🛠️ Tools & technologies
+**Development:** Python · Streamlit · Flask · FastAPI · Django REST Framework · SQL · PostgreSQL · Supabase
+
+**Workflow:** Git · GitHub · debugging · documentation · testing · deployment fundamentals
+
+## What I'm building towards
+
+- Developing reliable, end-to-end Python and machine-learning projects.
+- Improving model evaluation, data quality, and responsible-AI practices.
+- Building practical applications that make information and learning more accessible.
+- Strengthening backend, database, and software-engineering fundamentals.
+- Learning in public and contributing to collaborative projects.
+
+## Connect
+
+I'm always glad to learn from other developers, exchange ideas, receive constructive feedback, and collaborate on meaningful projects.
+
+- **Portfolio:** [muhammad-rafique-portfolio.streamlit.app](https://muhammad-rafique-portfolio.streamlit.app/)
+- **LinkedIn:** [muhammad-rafique-ai](https://www.linkedin.com/in/muhammad-rafique-ai)
+- **Email:** [muhammadrafiqcoder@gmail.com](mailto:muhammadrafiqcoder@gmail.com)
+- **GitHub:** [@MuhammadRafiq215](https://github.com/MuhammadRafiq215)
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,html,flask,fastapi" alt="Development tools" />
-
-</div>
-
-**Data and ML:** Python · Pandas · NumPy · Matplotlib · Seaborn · Plotly · Scikit-learn
-
-**Development:** Git · GitHub · Streamlit · Flask · FastAPI · SQL
-
-**Currently strengthening:** model evaluation · feature engineering · statistics · explainable AI · deployment fundamentals
-
-## 📌 What I'm working towards
-
-- Building complete, reproducible machine-learning projects
-- Improving model evaluation and responsible-AI practices
-- Developing useful AI-powered applications and automation
-- Strengthening computer science and software-engineering fundamentals
-- Contributing to projects that improve access to education and technology
-
-## 📈 GitHub activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MuhammadRafiq215&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadRafiq215&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=MuhammadRafiq215&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
-
-## 🤝 Let's connect
-
-I'm interested in learning from the developer and data-science community, collaborating on meaningful projects, and receiving constructive feedback.
-
-- 📧 **Email:** muhammadrafiqcoder@gmail.com
-- 💻 **GitHub:** [MuhammadRafiq215](https://github.com/MuhammadRafiq215)
-- 📷 **Instagram:** [@rafiqueuniverse98](https://www.instagram.com/rafiqueuniverse98/)
-
-<div align="center">
-
-**Learn · Analyze · Build · Improve**
+**Learn with curiosity. Build with purpose. Improve with every iteration.**
 
 </div>
